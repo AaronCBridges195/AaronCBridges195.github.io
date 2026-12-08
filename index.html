@@ -113,14 +113,6 @@
     outline-offset: -2px;
   }
 
-  .index-num {
-    font-style: italic;
-    color: var(--accent);
-    font-size: 0.9rem;
-    flex-shrink: 0;
-    width: 1.6rem;
-  }
-
   .summary-text {
     flex: 1;
     min-width: 0;
@@ -136,6 +128,16 @@
     color: var(--text-secondary);
     font-size: 0.95rem;
     margin: 0;
+  }
+
+  .project-date {
+    flex-shrink: 0;
+    font-style: italic;
+    color: var(--accent);
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+    /* Fixed width keeps titles aligned when months differ in length */
+    width: 7.5rem;
   }
 
   .chevron {
@@ -232,6 +234,7 @@
     body { padding: 2.5rem 1rem 4rem; }
     .project summary { padding: 0.9rem 1rem; }
     .project-content { padding: 0 1rem 1.3rem; }
+    .project-date { font-size: 0.8rem; width: 4.5rem; }
   }
 </style>
 </head>
@@ -256,7 +259,49 @@
 
       <details class="project">
         <summary>
-          <span class="index-num">01</span>
+          <time class="project-date" datetime="2026-10">October 2026</time>
+          <span class="summary-text">
+            <p class="project-title">NextEra Energy Financial Forecast</p>
+            <p class="project-tagline">Forecasting NextEra's earnings and capital spending through 2031</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">SQLite</span>
+              <span class="tech-tag">statsmodels</span>
+              <span class="tech-tag">Power BI</span>
+              <span class="tech-tag">DAX</span>
+            </div>
+
+            <p class="project-description">
+              A driver-based regression model forecasting adjusted earnings and
+              capital spending for NextEra Energy and its two segments, Florida
+              Power &amp; Light (FPL) and NextEra Energy Resources (NEER),
+              through 2031 under low, central and high scenarios.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Built a driver-based regression model forecasting adjusted earnings and capital spending for NextEra Energy and its 2 segments (FPL and NEER) through 2031, storing merged core data in a SQL database</li>
+              <li>Estimated log-linear OLS models for customer growth, capex, and segment earnings, and chose between competing specifications using fit, residual diagnostics, and out-of-sample stability</li>
+              <li>Designed an interactive Power BI dashboard with a scenario slicer synced across pages, DAX measures (CAGR, cumulative capex), and KPI cards, fed by a long-format export from the Python model</li>
+            </ul>
+
+            <img src="images/nee_dashboard.png" alt="NextEra forecast Power BI dashboard showing capital expenditures and net plant for FPL and NEER, with forecasts through 2031" style="width:100%;border-radius:4px;margin-bottom:1.3rem;">
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/NEE-Financial-Forecast" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary>
+          <time class="project-date" datetime="2026-08">August 2026</time>
           <span class="summary-text">
             <p class="project-title">Solar Sector Financial Dashboard</p>
             <p class="project-tagline">Tracking how solar companies respond financially to federal policy</p>
@@ -299,8 +344,9 @@
       </details>
 
       <!-- To add another project, copy the entire <details class="project">...</details>
-           block above, paste it below this comment, and update index-num, title,
-           tagline, tags, description, bullets, and links. -->
+           block above, paste it below this comment, and update title,
+           tagline, tags, description, bullets, and links. Set the project-date
+           text and its datetime attribute (YYYY-MM) to the new project's month. -->
 
     </div>
 
