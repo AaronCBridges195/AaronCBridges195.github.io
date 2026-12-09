@@ -243,6 +243,10 @@
     margin: 0 0 1.3rem;
   }
 
+  .project-credit + .project-credit {
+    margin-top: -0.6rem;
+  }
+
   .project-credit a {
     color: var(--text-secondary);
     text-decoration: underline;
@@ -311,6 +315,61 @@
     <p class="section-label">Projects</p>
 
     <div class="projects">
+
+      <details class="project">
+        <summary>
+          <time class="project-date" datetime="2026-12">December 2026</time>
+          <span class="summary-text">
+            <p class="project-title">Data Centers and Residential Electricity Prices</p>
+            <p class="project-tagline">Estimating what data center expansion has cost Virginia's households</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">pandas</span>
+              <span class="tech-tag">statsmodels</span>
+              <span class="tech-tag">linearmodels</span>
+              <span class="tech-tag">Difference-in-Differences</span>
+            </div>
+
+            <p class="project-description">
+              A causal study of whether the mass development of data centers raises
+              residential electricity prices, comparing Virginia, home to an estimated
+              265 data center campuses, with Wisconsin, home to 10, before and after
+              the 2019 surge in data center construction.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Built a difference-in-differences model on 400 state-months of EIA residential electricity price data (January 2010 to August 2026), checking parallel pre-2019 price trends between the treatment and control states</li>
+              <li>Compared naive OLS with two-way fixed-effects specifications using HAC standard errors; the preferred model estimates a 3.76% increase in Virginia's residential prices, significant at the 1% level</li>
+              <li>Translated the estimate into household costs of about 0.5¢ per kWh, or $62.02 per residential customer per year, and $1.55 billion statewide from 2019 to 2025</li>
+              <li>Presented the findings with my project partner in a 15-minute class presentation</li>
+            </ul>
+
+            <p class="project-credit">
+              Joint project with Fahad Alolayan for ECN 565, shared here with his direct
+              permission. His LinkedIn profile is linked from his name in the report.
+            </p>
+
+            <p class="project-credit">
+              Data: electricity prices and customers from the U.S. Energy Information
+              Administration's
+              <a href="https://www.eia.gov/electricity/data/eia861m/" target="_blank" rel="noopener">Form EIA-861M</a>;
+              data center counts from
+              <a href="https://cleanview.co/data-centers/us" target="_blank" rel="noopener">Cleanview Market Intelligence</a>.
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/Data-Center-Energy-Costs" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="files/Data_Center_Energy_Report.pdf" target="_blank" rel="noopener">View PDF report</a>
+              <a href="files/Data_Center_Energy_Presentation.pdf" target="_blank" rel="noopener">View presentation slides</a>
+            </div>
+          </div>
+        </div>
+      </details>
 
       <details class="project">
         <summary>
