@@ -49,11 +49,40 @@
     margin: 0 0 1.5rem;
   }
 
+  .education {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.2rem;
+    color: var(--text-primary);
+    font-size: 1rem;
+  }
+
+  .education li {
+    margin-bottom: 0.15rem;
+  }
+
   .bio {
     color: var(--text-secondary);
     font-size: 1.05rem;
     max-width: 60ch;
     margin: 0;
+  }
+
+  .contact-links {
+    margin: 1.2rem 0 0;
+    font-size: 0.95rem;
+  }
+
+  .contact-links a {
+    color: var(--accent-bright);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease;
+  }
+
+  .contact-links a:hover,
+  .contact-links a:focus-visible {
+    border-bottom-color: var(--accent-bright);
   }
 
   .divider {
@@ -262,11 +291,18 @@
 
     <header>
       <h1 class="name">Aaron C. Bridges</h1>
-      <p class="portfolio-title">Quantitative &amp; Data Analysis Portfolio</p>
+      <p class="portfolio-title">Data Science Portfolio</p>
+      <ul class="education">
+        <li>M.S. in Economics, Arizona State University, 2027, GPA: 3.7</li>
+        <li>B.A. in Economics, University of Maryland, 2026, GPA: 3.5</li>
+      </ul>
       <p class="bio">
-        Quantitative economics student constructing end-to-end data pipelines,
-        interactive models, and in-depth financial analysis at the intersection of finance, data science,
-        and energy economics.
+        Current M.S. in Economics student at Arizona State University, accelerated
+        program 2026-2027. Specializations include Data Science &amp; Econometrics,
+        Energy Economics, and Financial Regression Analysis.
+      </p>
+      <p class="contact-links">
+        <a href="https://www.linkedin.com/in/aaron-bridges-7a33b1338/" target="_blank" rel="noopener">linkedin.com/in/aaron-bridges-7a33b1338</a>
       </p>
     </header>
 
