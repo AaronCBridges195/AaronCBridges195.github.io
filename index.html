@@ -208,6 +208,24 @@
     background: rgba(255,255,255,0.02);
   }
 
+  .project-credit {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0 0 1.3rem;
+  }
+
+  .project-credit a {
+    color: var(--text-secondary);
+    text-decoration: underline;
+    text-decoration-color: var(--hairline);
+    text-underline-offset: 2px;
+  }
+
+  .project-credit a:hover,
+  .project-credit a:focus-visible {
+    color: var(--accent-bright);
+  }
+
   .project-links {
     display: flex;
     flex-wrap: wrap;
@@ -346,8 +364,59 @@
         </div>
       </details>
 
-      <!-- To add another project, copy the entire <details class="project">...</details>
-           block above, paste it below this comment, and update title,
+      <details class="project">
+        <summary>
+          <time class="project-date" datetime="2025-12">December 2025</time>
+          <span class="summary-text">
+            <p class="project-title">Machine Learning Methods in Bankruptcy Prediction</p>
+            <p class="project-tagline">Comparing six machine learning models for predicting firm bankruptcy</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">R</span>
+              <span class="tech-tag">caret</span>
+              <span class="tech-tag">glmnet</span>
+              <span class="tech-tag">XGBoost</span>
+              <span class="tech-tag">torch</span>
+            </div>
+
+            <p class="project-description">
+              An empirical comparison of six machine learning models on a highly
+              imbalanced dataset, where only 220 of 6,819 firms went bankrupt.
+              Models were ranked on F1-score and recall rather than accuracy; the
+              boosted tree came out strongest, though no model was reliable enough
+              to use on its own.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Used R to conduct an empirical comparison of 6 machine learning models (neural network, boosted tree, LASSO, backward stepwise, KNN, and standard logit) on a dataset of 6,800+ firms and 95 financial variables to determine viability for firm bankruptcy prediction</li>
+              <li>Evaluated model performance using cross-validation and out-of-sample metrics, documenting findings in a 30-page report including methodological discussion and data visualizations</li>
+            </ul>
+
+            <img src="images/bankruptcy_precision.png" alt="Bar chart of test precision across the six models, with the boosted tree highest at about 0.48 and the neural network lowest at about 0.22" style="width:100%;border-radius:4px;margin-bottom:1.3rem;">
+
+            <p class="project-credit">
+              Data: the Taiwanese Bankruptcy Prediction dataset, assembled from
+              Taiwan Economic Journal records by Liang, Lu, Tsai &amp; Shih in
+              <a href="https://doi.org/10.1016/j.ejor.2016.01.012" target="_blank" rel="noopener"><cite>Financial ratios and corporate governance indicators in bankruptcy prediction: A comprehensive study</cite></a>
+              (2016), and published by the
+              <a href="https://doi.org/10.24432/C5004D" target="_blank" rel="noopener">UCI Machine Learning Repository</a>
+              under CC BY 4.0.
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/Machine-Learning-Methods-in-Bankruptcy-Prediction" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="files/Bankruptcy_Prediction_Report.pdf" target="_blank" rel="noopener">View PDF report</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- To add another project, copy an entire <details class="project">...</details>
+           block above and paste it in date order (newest first), then update title,
            tagline, tags, description, bullets, and links. Set the project-date
            text and its datetime attribute (YYYY-MM) to the new project's month. -->
 
