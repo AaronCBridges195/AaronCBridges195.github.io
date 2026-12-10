@@ -573,6 +573,57 @@
 
       <details class="project">
         <summary>
+          <time class="project-date" datetime="2025-05">May 2025</time>
+          <span class="summary-text">
+            <p class="project-title">Testing the Kuznets Curve: Income and Air Pollution</p>
+            <p class="project-tagline">Does pollution in Chinese cities rise and then fall as incomes grow?</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">Stata</span>
+              <span class="tech-tag">Panel Data</span>
+              <span class="tech-tag">Fixed &amp; Random Effects</span>
+              <span class="tech-tag">OLS</span>
+            </div>
+
+            <p class="project-description">
+              A panel-data test of the environmental Kuznets curve, which predicts that pollution
+              rises with income at first and then falls, using air pollution and income data for
+              85 Chinese cities from 2003 to 2012. Building on Zheng and Kahn (2017), every model
+              shows pollution falling as income rises, with no initial increase, so the data
+              supports only half of the hypothesized curve.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Estimated the income polynomial from the paper's Table 1, regressing PM10 on log GDP per capita and its square and cube, with and without year fixed effects; signs and significance matched the paper's</li>
+              <li>Built up linear, quadratic and cubic fits step by step and graphed each, finding a downward slope every time</li>
+              <li>Diagnosed near-perfect collinearity among the income terms (correlations of 0.996 to 0.999), which helps explain adjusted R² values below 2.2%</li>
+              <li>Estimated fixed and random effects panel models with population, manufacturing share and a year trend, and used a Hausman test (χ²(5) = 39.10, p &lt; 0.001) to choose fixed effects</li>
+            </ul>
+
+            <img src="images/kuznets_cubic_fit.png" alt="Stata scatterplot of PM10 concentration against log GDP per capita for 85 Chinese cities, with a cubic fitted line that slopes gently downward across the whole income range" style="width:100%;border-radius:4px;margin-bottom:1.3rem;">
+
+            <p class="project-credit">
+              Data and approach from Siqi Zheng and Matthew E. Kahn,
+              <a href="https://doi.org/10.1257/jep.31.1.71" target="_blank" rel="noopener"><cite>A New Era of Pollution Progress in Urban China?</cite></a>,
+              <cite>Journal of Economic Perspectives</cite> (2017). PM10 readings are derived from the
+              Air Pollution Index of China's Ministry of Environmental Protection; city statistics come
+              from the China Statistical Yearbooks and China City Statistical Yearbooks.
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/Testing-the-Kuznets-Curve" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="files/Kuznets_Curve_Report.pdf" target="_blank" rel="noopener">View PDF report</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary>
           <time class="project-date" datetime="2025-04">April 2025</time>
           <span class="summary-text">
             <p class="project-title">Imports and Manufacturing Development in the U.S.</p>
