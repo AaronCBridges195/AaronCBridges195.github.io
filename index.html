@@ -419,6 +419,65 @@
 
       <details class="project">
         <summary>
+          <time class="project-date" datetime="2026-09">September 2026</time>
+          <span class="summary-text">
+            <p class="project-title">Heat and Electricity Demand in Phoenix</p>
+            <p class="project-tagline">Finding the right model for how Phoenix's power demand responds to heat</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">pandas</span>
+              <span class="tech-tag">statsmodels</span>
+              <span class="tech-tag">linearmodels</span>
+            </div>
+
+            <p class="project-description">
+              A group study of how daily electricity demand for Phoenix's two utilities,
+              APS and SRP, responds to temperature from January 2021 to June 2026, and of
+              which functional form captures that relationship. Each additional degree
+              above 85°F raises daily electricity use by about 1.48%, while past 115°F,
+              peak demand starts to fall.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Started from scatterplots, which showed demand flat between 50°F and 85°F and rising steeply above it; rejected a straight-line model in favor of a cooling-degree regressor that counts degrees above 85°F</li>
+              <li>Tested alternative forms of that regressor (average vs. maximum temperature, indicator interactions vs. differenced regressors) and kept the maximum-temperature version, which gave the strongest t-statistic with almost no loss of fit</li>
+              <li>Added weekend, month and year controls to separate heat from seasonal, weekly and growth patterns, raising R² from 0.647 to 0.924</li>
+              <li>Stress-tested the preferred model with a month-by-temperature interaction, separate APS and SRP regressions, a utility indicator and fixed effects; none materially improved fit or precision</li>
+              <li>Extended the approach to peak demand with a second regressor above 115°F, finding a 1.47% drop in peak demand per degree that a naive model missed entirely</li>
+            </ul>
+
+            <img src="images/phoenix_demand_vs_temperature.png" alt="Scatterplot of daily electricity demand against the daily high temperature in Phoenix, with a straight fitted line; demand stays flat below about 85°F and rises steeply above it, a curve the straight line misses" style="width:100%;border-radius:4px;margin-bottom:1.3rem;">
+
+            <p class="project-credit">
+              Group project with Matthew J. Devereux, Ahmad N. Faqih and Raghad Alotaibi,
+              shared here with the agreement of every member. Each member's LinkedIn
+              profile is linked from their name on the first slide of the presentation.
+            </p>
+
+            <p class="project-credit">
+              Data: daily electricity demand from the U.S. Energy Information
+              Administration's
+              <a href="https://www.eia.gov/electricity/gridmonitor/" target="_blank" rel="noopener">Hourly Electric Grid Monitor</a>;
+              daily temperatures at Phoenix Sky Harbor from
+              <a href="https://www.ncei.noaa.gov/" target="_blank" rel="noopener">NOAA's National Centers for Environmental Information</a>.
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/Energy-and-Temperature-in-PHX-AZ" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="files/Phoenix_Heat_Power_Presentation.pdf" target="_blank" rel="noopener">View presentation slides</a>
+              <a href="files/Phoenix_Heat_Power_Conclusions_Memo.pdf" target="_blank" rel="noopener">View conclusions memo</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <details class="project">
+        <summary>
           <time class="project-date" datetime="2026-08">August 2026</time>
           <span class="summary-text">
             <p class="project-title">Solar Sector Financial Dashboard</p>
