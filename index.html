@@ -512,6 +512,53 @@
         </div>
       </details>
 
+      <details class="project">
+        <summary>
+          <time class="project-date" datetime="2025-04">April 2025</time>
+          <span class="summary-text">
+            <p class="project-title">Imports and Manufacturing Development in the U.S.</p>
+            <p class="project-tagline">Testing whether imports or exports move with U.S. manufacturing growth</p>
+          </span>
+          <span class="chevron"></span>
+        </summary>
+        <div class="project-content">
+          <div class="project-content-inner">
+            <div class="tech-tags">
+              <span class="tech-tag">Stata</span>
+              <span class="tech-tag">Time Series</span>
+              <span class="tech-tag">Autoregressive Models</span>
+              <span class="tech-tag">OLS</span>
+            </div>
+
+            <p class="project-description">
+              A time-series analysis of U.S. real manufacturing output from 1950 to 2011,
+              replicating the central finding of Kliesen and Tatom (2013): contrary to
+              conventional wisdom, import growth, not export growth, moves closely with
+              the growth of U.S. manufacturing.
+            </p>
+
+            <ul class="project-bullets">
+              <li>Estimated a linear time trend in logged real manufacturing value added, finding growth of about 3.2% a year with the trend explaining nearly 99% of the series' variation</li>
+              <li>Fit AR(1) through AR(3) models to the detrended series and used ACF and PACF diagnostics to confirm a stationary AR(1) process</li>
+              <li>Replicated the paper's comparison of trade and manufacturing growth: export growth showed almost no relationship, while import growth explained about 80% of the variation in manufacturing growth</li>
+            </ul>
+
+            <img src="images/manufacturing_import_growth.png" alt="Stata scatterplot of annual import growth against manufacturing growth with a steep upward fitted line, showing a strong positive relationship" style="width:100%;border-radius:4px;margin-bottom:1.3rem;">
+
+            <p class="project-credit">
+              Data and approach from Kevin L. Kliesen and John A. Tatom,
+              <a href="https://doi.org/10.20955/r.95.27-50" target="_blank" rel="noopener"><cite>U.S. Manufacturing and the Importance of International Trade: It's Not What You Think</cite></a>,
+              Federal Reserve Bank of St. Louis <cite>Review</cite> (2013).
+            </p>
+
+            <div class="project-links">
+              <a href="https://github.com/AaronCBridges195/Manufacturing-Imports" target="_blank" rel="noopener">View on GitHub</a>
+              <a href="files/Manufacturing_Imports_Report.pdf" target="_blank" rel="noopener">View PDF report</a>
+            </div>
+          </div>
+        </div>
+      </details>
+
       <!-- To add another project, copy an entire <details class="project">...</details>
            block above and paste it in date order (newest first), then update title,
            tagline, tags, description, bullets, and links. Set the project-date
